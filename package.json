@@ -2,12 +2,10 @@
   "name": "velomeet",
   "version": "0.1.0",
   "private": true,
-  "scripts": {
-    "dev": "next dev",
+    "scripts": {
+    "dev": "tsx server.ts",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint",
-    "contract:emit": "prisma contract emit"
+    "start": "tsx server.ts"
   },
   "overrides": {
     "better-auth": {
@@ -30,7 +28,10 @@
     "pg": "^8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "temporal-polyfill": "^1.0.9"
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4",
+    "temporal-polyfill": "^1.0.9",
+    "tsx": "^4.23.18"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
